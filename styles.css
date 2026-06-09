@@ -1,1 +1,27 @@
 /*  your css code here. If applicable */
+.main{
+	display:flex;
+	flex-direction:row;
+	
+} 
+.header{
+	text-align:center;
+	background-color:black;
+	color:white;
+}
+
+img{
+	width:250px;
+	display:flex;
+	flex-direction:coloumn;
+}
+.new{
+	width:500px;
+	margin:20px;
+	
+}
+.news{
+	width:200px;
+	margin:10px;
+}
+}
